@@ -28,12 +28,26 @@ const AUDIENCE_OPTIONS = [
   { value: 'adult', label: '成人' },
   { value: 'kid', label: '國中／國小' },
 ]
+
 const EMOTIONS = [
-  { name: '說不清楚', emoji: '😕' }, { name: '平靜', emoji: '😌' }, { name: '挫折', emoji: '😣' },
-  { name: '好奇', emoji: '🤔' }, { name: '驚訝', emoji: '😮' }, { name: '困惑', emoji: '😕' },
-  { name: '擔心', emoji: '😟' }, { name: '害怕', emoji: '😨' }, { name: '難過', emoji: '😢' },
-  { name: '煩躁', emoji: '😣' }, { name: '生氣', emoji: '😠' }, { name: '疲倦', emoji: '😩' },
-]
+  { name: '憤怒', emoji: '🤬' },
+  { name: '煩躁', emoji: '😤' },
+  { name: '生氣', emoji: '😠' },
+  { name: '緊張', emoji: '😬' },
+  { name: '焦慮', emoji: '😰' },
+  { name: '不安', emoji: '😥' },
+  { name: '擔心', emoji: '😟' },
+  { name: '害怕', emoji: '😨' },
+  { name: '沮喪', emoji: '😞' },
+  { name: '難過', emoji: '😢' },
+  { name: '委屈', emoji: '🥺' },
+  { name: '困惑', emoji: '😕' },
+  { name: '絕望', emoji: '😩' },
+  { name: '沈重', emoji: '😔' },
+  { name: '孤單', emoji: '😶' },
+  { name: '疲倦', emoji: '😴' },
+];
+
 const LINE_NAMES = ['初爻', '二爻', '三爻', '四爻', '五爻', '上爻']
 const STEPS = ['基本資料', '設定問題', '卜卦前解方', '擲骰起卦', '卦象結果', '觀象反思', 'AI解卦與行動', '預覽與匯出']
 const DIE_PIPS = { 1: [4], 2: [0, 8], 3: [0, 4, 8], 4: [0, 2, 6, 8], 5: [0, 2, 4, 6, 8], 6: [0, 2, 3, 5, 6, 8] }
